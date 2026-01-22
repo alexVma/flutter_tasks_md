@@ -45,7 +45,7 @@ class _HomeScreenState extends State<HomeScreen> {
               child: CircularProgressIndicator(),
             );
           }
-
+        /// Manejo de errores
           if (taskController.error != null) {
             return Center(
               child: Column(
@@ -120,6 +120,7 @@ class _HomeScreenState extends State<HomeScreen> {
           );
         },
       ),
+      /// Botón flotante para agregar tarea
       floatingActionButton: FloatingActionButton(
         onPressed: () => _navigateToAddTask(context),
         backgroundColor: Colors.blue.shade700,
@@ -137,7 +138,7 @@ class _HomeScreenState extends State<HomeScreen> {
     );
 
     if (result == true && mounted) {
-      // LLAMAMOS AL CARGADO DE TAREAS PARA QUE LA LISTA SE RECONSTRUYA Y DISPARE LA ANIMACIÓN
+      /// Recargar tareas después de agregar una nueva
       context.read<TaskController>().loadTasks();
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
@@ -148,6 +149,7 @@ class _HomeScreenState extends State<HomeScreen> {
       );
     }
   }
+
 
   Future<void> _showDeleteAllDialog(BuildContext context) async {
     final taskController = context.read<TaskController>();
@@ -200,6 +202,7 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 }
 
+/// Tarjeta individual de tarea
 class _TaskCard extends StatelessWidget {
   final Task task;
 

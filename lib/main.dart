@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_tasks_md/features/home/domain/usecases/UpdateTaskUseCase.dart';
+import 'package:flutter_tasks_md/features/home/domain/usecases/update_task_usecase.dart';
 import 'package:flutter_tasks_md/features/home/domain/usecases/add_task_usecase.dart';
 import 'package:flutter_tasks_md/features/home/domain/usecases/delete_all_tasks_usecase.dart';
 import 'package:flutter_tasks_md/features/home/domain/usecases/delete_task_usecase.dart';
@@ -15,7 +15,7 @@ import 'package:flutter_tasks_md/features/home/presentation/controllers/task_con
 import 'package:flutter_tasks_md/features/home/presentation/controllers/welcome_controller.dart';
 
 // 3. Importaciones de Data y Domain (Repositorios y Casos de Uso)
-import 'package:flutter_tasks_md/features/home/data/repositories/task_repositoryImpl.dart'; // Verifica que la "I" sea mayúscula o minúscula según tu archivo
+import 'package:flutter_tasks_md/features/home/data/repositories/task_repositoryImpl.dart'; 
 import 'package:flutter_tasks_md/features/home/data/database-task.dart';
 import 'package:flutter_tasks_md/features/home/data/repositories/welcome_repository_impl.dart';
 import 'package:flutter_tasks_md/features/home/domain/usecases/get_welcome_message.dart';

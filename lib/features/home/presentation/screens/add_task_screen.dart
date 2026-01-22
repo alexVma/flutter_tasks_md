@@ -146,10 +146,7 @@ class _AddTaskScreenState extends State<AddTaskScreen> {
                     'Activa si la tarea ya está terminada',
                   ),
                   activeColor: Colors.green,
-                  secondary: Icon(
-                    _isCompleted ? Icons.check_circle : Icons.circle_outlined,
-                    color: _isCompleted ? Colors.green : Colors.grey,
-                  ),
+
                 ),
               ),
               const SizedBox(height: 30),

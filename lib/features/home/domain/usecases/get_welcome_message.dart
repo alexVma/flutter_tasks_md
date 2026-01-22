@@ -6,6 +6,7 @@ class GetWelcomeMessage {
 
   GetWelcomeMessage(this.repository);
 
+/// Obtiene el mensaje de bienvenida utilizando el repositorio
   Future<WelcomeMessage> call() async {
     return await repository.getWelcomeMessage();
   }

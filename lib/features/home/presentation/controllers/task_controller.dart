@@ -4,7 +4,7 @@ import '../../domain/usecases/get_tasks_usecase.dart';
 import '../../domain/usecases/add_task_usecase.dart';
 import '../../domain/usecases/delete_task_usecase.dart';
 import '../../domain/usecases/delete_all_tasks_usecase.dart';
-import '../../domain/usecases/UpdateTaskUseCase.dart';
+import '../../domain/usecases/update_task_usecase.dart';
 
 
 class TaskController extends ChangeNotifier {

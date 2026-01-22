@@ -6,6 +6,7 @@ class GetTasksUseCase {
 
   GetTasksUseCase(this.repository);
 
+/// Obtiene todas las tareas utilizando el repositorio
   Future<List<Task>> call() async {
     return await repository.getAllTasks();
   }

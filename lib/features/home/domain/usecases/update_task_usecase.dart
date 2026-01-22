@@ -6,6 +6,7 @@ class UpdateTaskUseCase {
 
   UpdateTaskUseCase(this.repository);
 
+/// Actualiza una tarea existente utilizando el repositorio
   Future<void> call(Task task) async {
     return await repository.updateTask(task);
   }

@@ -42,14 +42,14 @@ class DatabaseHelper {
     ''');
   }
 
-  // Create
+  
   Future<Task> createTask(Task task) async {
     final db = await database;
     final id = await db.insert('tasks', task.toMap());
     return task.copyWith(id: id);
   }
 
-  // Read all tasks
+
   Future<List<Task>> getAllTasks() async {
     final db = await database;
     const orderBy = 'createdAt DESC';
@@ -57,7 +57,7 @@ class DatabaseHelper {
     return result.map((json) => Task.fromMap(json)).toList();
   }
 
-  // Read single task
+  
   Future<Task?> getTask(int id) async {
     final db = await database;
     final maps = await db.query(
@@ -72,7 +72,7 @@ class DatabaseHelper {
     return null;
   }
 
-  // Update
+
   Future<int> updateTask(Task task) async {
     final db = await database;
     return db.update(
@@ -83,7 +83,7 @@ class DatabaseHelper {
     );
   }
 
-  // Delete
+ 
   Future<int> deleteTask(int id) async {
     final db = await database;
     return await db.delete(
@@ -93,13 +93,13 @@ class DatabaseHelper {
     );
   }
 
-  // Delete all tasks
+ 
   Future<int> deleteAllTasks() async {
     final db = await database;
     return await db.delete('tasks');
   }
 
-  // Close database
+  
   Future<void> close() async {
     final db = await database;
     db.close();

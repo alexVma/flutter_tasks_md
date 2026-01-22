@@ -5,6 +5,7 @@ class DeleteAllTasksUseCase {
 
   DeleteAllTasksUseCase(this.repository);
 
+/// Elimina todas las tareas utilizando el repositorio
   Future<void> call() async {
     return await repository.deleteAllTasks();
   }

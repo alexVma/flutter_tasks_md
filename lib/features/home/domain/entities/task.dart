@@ -29,6 +29,7 @@ class Task {
     );
   }
 
+/// Convierte la tarea a un mapa para almacenamiento en base de datos
   Map<String, dynamic> toMap() {
     return {
       'id': id,
@@ -39,6 +40,7 @@ class Task {
     };
   }
 
+/// Crea una tarea a partir de un mapa recuperado de la base de datos
   factory Task.fromMap(Map<String, dynamic> map) {
     return Task(
       id: map['id'] as int?,
@@ -49,6 +51,7 @@ class Task {
     );
   }
 
+/// Devuelve una representación de cadena de la tarea
   @override
   String toString() {
     return 'Task(id: $id, title: $title, description: $description, isCompleted: $isCompleted, createdAt: $createdAt)';
