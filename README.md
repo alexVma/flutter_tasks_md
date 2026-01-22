@@ -74,3 +74,22 @@ Si deseas ir un paso más allá, puedes:
 ---
 
 ¡Gracias por participar y mucho éxito! 🚀
+
+
+# Solución Desafío Técnico - Anderson Jordan Garcia
+
+## 🛠 Arquitectura Utilizada
+He implementado **Clean Architecture** para asegurar la escalabilidad y el desacoplamiento del código, dividiendo el proyecto en:
+
+* **Domain:** Entidades, Contratos de Repositorio y Casos de Uso (Lógica de negocio pura).
+* **Data:** Implementación de Repositorios y persistencia local con **SQLite**.
+* **Presentation:** UI (Widgets) y Manejo de estado con **Provider**.
+
+## 🚀 Decisiones Técnicas
+* **Persistencia:** Se eligió **SQLite** para manejar de forma eficiente la persistencia de datos relacionales.
+* **Inyección de Dependencias:** Se utilizó el sistema de inyección de `Provider` para desacoplar las capas y facilitar futuras pruebas unitarias.
+* **Casos de Uso:** Cada acción del CRUD y el mensaje de bienvenida se encapsularon en Use Cases siguiendo los principios **SOLID**.
+
+## 📦 Instalación
+1. flutter pub get
+2. flutter run
